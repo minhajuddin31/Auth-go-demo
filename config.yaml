@@ -1,0 +1,29 @@
+# Auth Service Configuration
+# This file can be used to override default values
+# Environment variables take precedence over this file
+
+environment: development
+
+database:
+  host: "127.0.0.1"
+  port: 3306
+  user: "auth_user"
+  password: "your_secure_password"
+  name: "auth_db"
+  ssl_mode: "disable"
+
+server:
+  port: "8080"
+  host: "0.0.0.0"
+  read_timeout: 30
+  write_timeout: 30
+  idle_timeout: 60
+
+jwt:
+  secret_key: "your-super-secret-jwt-key-change-this-in-production"
+  duration: 24  # hours
+
+log:
+  level: "info"
+  format: "json"
+  output_path: "logs/auth-service.log" 
